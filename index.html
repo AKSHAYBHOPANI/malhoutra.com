@@ -799,37 +799,37 @@
                 <div class="gallery-grid section-hidden">
                     <!-- Gallery Items - Using placeholder images, replace with actual images -->
                     <div class="gallery-item" data-index="0">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 1" loading="lazy">
+                        <img src="images/gallery/1.jpeg" alt="Gallery Image 1" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Aerospace Innovation</p>
                         </div>
                     </div>
                     <div class="gallery-item" data-index="1">
-                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 2" loading="lazy">
+                        <img src="images/gallery/2.jpeg" alt="Gallery Image 2" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Manufacturing Excellence</p>
                         </div>
                     </div>
                     <div class="gallery-item" data-index="2">
-                        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 3" loading="lazy">
+                        <img src="images/gallery/3.jpg" alt="Gallery Image 3" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Technology Leadership</p>
                         </div>
                     </div>
                     <div class="gallery-item" data-index="3">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 4" loading="lazy">
+                        <img src="images/gallery/4.jpg" alt="Gallery Image 4" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Design Innovation</p>
                         </div>
                     </div>
                     <div class="gallery-item" data-index="4">
-                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 5" loading="lazy">
+                        <img src="images/gallery/5.jpg" alt="Gallery Image 5" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Global Partnerships</p>
                         </div>
                     </div>
                     <div class="gallery-item" data-index="5">
-                        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery Image 6" loading="lazy">
+                        <img src="images/gallery/6.jpg" alt="Gallery Image 6" loading="lazy">
                         <div class="gallery-overlay">
                             <p class="text-white font-semibold">Industry Recognition</p>
                         </div>
@@ -1161,18 +1161,6 @@
             }
         });
         
-        // Performance optimization: Lazy load images if any are added later
-        if ('loading' in HTMLImageElement.prototype) {
-            const images = document.querySelectorAll('img[loading="lazy"]');
-            images.forEach(img => {
-                img.src = img.dataset.src;
-            });
-        } else {
-            // Fallback for browsers that don't support lazy loading
-            const script = document.createElement('script');
-            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js';
-            document.body.appendChild(script);
-        }
     </script>
 </body>
 </html>
