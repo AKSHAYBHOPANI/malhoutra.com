@@ -6,13 +6,13 @@
     <meta name="description" content="Dr. Udayant Malhoutra - Promoter CEO & Managing Director of Dynamatic Technologies Limited">
     <title>Dr. Udayant Malhoutra | CEO & Managing Director</title>
     
+    <!-- Resource Hints for Performance -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="dns-prefetch" href="https://platform.twitter.com">
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     
     <style>
         * {
@@ -26,12 +26,12 @@
         }
         
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: Arial, sans-serif;
             overflow-x: hidden;
         }
         
         .font-display {
-            font-family: 'Playfair Display', serif;
+            font-family: Arial, sans-serif;
         }
         
         /* Custom animations */
@@ -119,7 +119,7 @@
         }
         
         .gradient-text {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #000000 0%, #666666 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -148,12 +148,12 @@
         }
         
         ::-webkit-scrollbar-thumb {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #000000 0%, #666666 100%);
             border-radius: 5px;
         }
         
         ::-webkit-scrollbar-thumb:hover {
-            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            background: linear-gradient(135deg, #666666 0%, #000000 100%);
         }
         
         /* Glass morphism effect */
@@ -177,7 +177,7 @@
         }
         
         .navbar-dark .gradient-text {
-            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -188,11 +188,11 @@
         }
         
         .navbar-light a:hover {
-            color: #9333ea !important; /* purple-600 */
+            color: #000000 !important;
         }
         
         .navbar-dark a:hover {
-            color: #fbbf24 !important; /* yellow-400 */
+            color: #ffffff !important;
         }
         
         /* Mobile menu styles */
@@ -207,7 +207,7 @@
         }
         
         .mobile-menu-dark a:hover {
-            color: #fbbf24 !important;
+            color: #ffffff !important;
         }
         
         .mobile-menu-light {
@@ -220,7 +220,7 @@
         }
         
         .mobile-menu-light a:hover {
-            color: #9333ea !important;
+            color: #000000 !important;
         }
         
         /* Mobile menu animation */
@@ -274,7 +274,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #000000 0%, #666666 100%);
             display: flex;
             justify-content: center;
             align-items: center;
@@ -545,9 +545,9 @@
         </div>
         
         <div class="absolute inset-0 overflow-hidden z-10">
-            <div class="absolute top-20 left-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float"></div>
-            <div class="absolute top-40 right-10 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float" style="animation-delay: 2s;"></div>
-            <div class="absolute -bottom-8 left-1/2 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float" style="animation-delay: 4s;"></div>
+            <div class="absolute top-20 left-10 w-72 h-72 bg-gray-400 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-gray-500 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float" style="animation-delay: 2s;"></div>
+            <div class="absolute -bottom-8 left-1/2 w-72 h-72 bg-gray-300 rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-float" style="animation-delay: 4s;"></div>
         </div>
         
         <div class="container mx-auto px-6 py-20 text-center relative z-20">
@@ -558,7 +558,7 @@
                         <span style="animation-delay: 0.2s;"> </span>
                         <span style="animation-delay: 0.3s;">Udayant</span>
                         <span style="animation-delay: 0.4s;"> </span>
-                        <span style="animation-delay: 0.5s; background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Malhoutra</span>
+                        <span style="animation-delay: 0.5s; background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Malhoutra</span>
                     </span>
                 </h1>
                 <p class="text-xl md:text-2xl text-white mb-4 animate-fadeInUp drop-shadow-lg" style="animation-delay: 0.6s;">
@@ -568,10 +568,10 @@
                     Dynamatic Technologies Limited
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fadeInUp" style="animation-delay: 0.8s;">
-                    <a href="#about" class="px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                    <a href="#about" class="px-8 py-4 bg-gradient-to-r from-gray-800 to-black text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
                         Explore Journey
                     </a>
-                    <a href="#contact" class="px-8 py-4 border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-purple-600 transform hover:scale-105 transition-all duration-300">
+                    <a href="#contact" class="px-8 py-4 border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-black transform hover:scale-105 transition-all duration-300">
                         Get In Touch
                     </a>
                 </div>
@@ -592,13 +592,13 @@
             <div class="max-w-4xl mx-auto section-hidden">
                 <div class="prose prose-lg max-w-none">
                     <p class="text-gray-700 leading-relaxed mb-6 text-lg">
-                        <strong class="text-gray-900">Udayant Malhoutra</strong> is the Promoter CEO & Managing Director of <strong class="text-purple-600">Dynamatic Technologies Limited</strong>. Dynamatic is a world-class design, engineering and manufacturing company which designs and builds highly engineered products for Hydraulic, Aeronautic, Metallurgy and Security applications.
+                        <strong class="text-gray-900">Udayant Malhoutra</strong> is the Promoter CEO & Managing Director of <strong class="text-black">Dynamatic Technologies Limited</strong>. Dynamatic is a world-class design, engineering and manufacturing company which designs and builds highly engineered products for Hydraulic, Aeronautic, Metallurgy and Security applications.
                     </p>
                     <p class="text-gray-700 leading-relaxed mb-6 text-lg">
                         Dynamatic Technologies Limited is a leading private R&D organisation with numerous patents and inventions to its credit, and partners marquee customers like <span class="font-semibold">Airbus, Boeing, Bell Helicopter, BMW, Audi, Daimler, Mercedes, John Deere and Cummins</span> on a single source basis.
                     </p>
                     <p class="text-gray-700 leading-relaxed mb-6 text-lg">
-                        Udayant Malhoutra has served as the CEO and Managing Director of Dynamatic Technologies for <strong class="text-purple-600">over forty years</strong>, leading the transformation of the company into a knowledge-driven enterprise. He also chairs Eisenwerk Erla GmbH in Germany and Dynamatic Limited in the UK—both wholly owned subsidiaries of Dynamatic Technologies.
+                        Udayant Malhoutra has served as the CEO and Managing Director of Dynamatic Technologies for <strong class="text-black">over forty years</strong>, leading the transformation of the company into a knowledge-driven enterprise. He also chairs Eisenwerk Erla GmbH in Germany and Dynamatic Limited in the UK—both wholly owned subsidiaries of Dynamatic Technologies.
                     </p>
                     <p class="text-gray-700 leading-relaxed mb-6 text-lg">
                         Under his leadership, the company has evolved from a manufacturer of hydraulic gear pumps into a diversified enterprise spanning <span class="font-semibold">Automotive, Aerospace & Defence, Security & Surveillance, Drone and Autonomous Technologies, Biotechnology, and NABL-accredited laboratories</span>.
@@ -609,7 +609,7 @@
     </section>
     
     <!-- Key Contributions Section -->
-    <section id="achievements" class="py-20 bg-gradient-to-br from-purple-50 to-blue-50 relative z-10">
+    <section id="achievements" class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center mb-16 section-hidden">
@@ -621,33 +621,33 @@
                 
                 <div class="grid md:grid-cols-2 gap-8 mb-16">
                     <div class="bg-white p-8 rounded-2xl shadow-lg card-hover section-hidden">
-                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-blue-500 rounded-full flex items-center justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-gray-700 to-black rounded-full flex items-center justify-center mb-6">
                             <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
                             </svg>
                         </div>
                         <h3 class="text-2xl font-bold mb-4 text-gray-900">Chairman, CII National Committee on Design Innovation</h3>
-                        <img src="images/achievements/cii-national-committee-on-design-innovation.png" alt="CII National Committee on Design Innovation" class="w-full h-auto mb-4">
+                        <img src="images/achievements/cii-national-committee-on-design-innovation.png" alt="CII National Committee on Design Innovation" class="w-full h-auto mb-4" loading="lazy">
                         <p class="text-gray-600 leading-relaxed">
                             He advocates strongly for design to be recognized as a 'Movement' and for the implementation of policies that foster design leadership in industry. He has also served on the Board of Governors, IIT Kanpur, besides being the past Chairman of the National Sector Skills Council for Strategic Manufacturing.
                         </p>
                     </div>
 
                     <div class="bg-white p-8 rounded-2xl shadow-lg card-hover section-hidden">
-                        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-full flex items-center justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-gray-600 to-gray-800 rounded-full flex items-center justify-center mb-6">
                             <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                             </svg>
                         </div>
                         <h3 class="text-2xl font-bold mb-4 text-gray-900">Strategic Vision</h3>
-                        <img src="images/achievements/strategic-vision.png" alt="Strategic Vision" class="w-full h-auto mb-4">
+                        <img src="images/achievements/strategic-vision.png" alt="Strategic Vision" class="w-full h-auto mb-4" loading="lazy">
                         <p class="text-gray-600 leading-relaxed">
                             He champions the idea of 'Design from Handicraft to Spacecraft,' emphasizing the critical link between traditional Indian craft and modern, high-technology design with the nation's economic and defence goals.
                         </p>
                     </div>
                     
                     <div class="bg-white p-8 rounded-2xl shadow-lg card-hover section-hidden">
-                        <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center mb-6">
                             <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                             </svg>
@@ -660,20 +660,20 @@
                     
                     
                     <div class="bg-white p-8 rounded-2xl shadow-lg card-hover section-hidden">
-                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-gray-800 to-gray-600 rounded-full flex items-center justify-center mb-6">
                             <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
                             </svg>
                         </div>
                         <h3 class="text-2xl font-bold mb-4 text-gray-900">NID Amaravati</h3>
-                        <img src="images/achievements/nid-amaravati.png" alt="NID Amaravati" class="w-full h-auto mb-4">
+                        <img src="images/achievements/nid-amaravati.png" alt="NID Amaravati" class="w-full h-auto mb-4" loading="lazy">
                         <p class="text-gray-600 leading-relaxed">
                             He was instrumental in establishing the National Institute of Design (NID) at Amaravati (Andhra Pradesh), significantly expanding the country's premier design education infrastructure.
                         </p>
                     </div>
                 </div>
                 
-                <div class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 md:p-12 rounded-2xl text-white section-hidden">
+                <div class="bg-gradient-to-r from-gray-800 to-black p-8 md:p-12 rounded-2xl text-white section-hidden">
                     <p class="text-xl md:text-2xl font-semibold leading-relaxed text-center">
                         "Dr. Malhoutra's work effectively bridges the worlds of high-tech manufacturing (aerospace, defence) and national design strategy, using his influence to embed design as a core driver for innovation and competitive advantage in India."
                     </p>
@@ -690,40 +690,40 @@
                     <h2 class="text-4xl font-display font-bold mb-12 text-center gradient-text">Leadership & Impact</h2>
                     
                     <div class="space-y-8">
-                        <div class="border-l-4 border-purple-600 pl-6">
+                        <div class="border-l-4 border-black pl-6">
                             <h3 class="text-xl font-bold mb-2 text-gray-900">KIADB Aerospace Park</h3>
-                            <img src="images/achievements/kiadb-aerospace-park.png" alt="KIADB Aerospace Park" class="w-full h-auto mb-4">
+                            <img src="images/achievements/kiadb-aerospace-park.png" alt="KIADB Aerospace Park" class="w-full h-auto mb-4" loading="lazy">
                             <p class="text-gray-600 leading-relaxed">
                                 Played a key role in collaborating with the Government of Karnataka to conceptualise and develop the KIADB Aerospace Park, successfully attracting major global OEMs and strategic suppliers during its early stages.
                             </p>
                         </div>
                         
-                        <div class="border-l-4 border-blue-600 pl-6">
+                        <div class="border-l-4 border-gray-700 pl-6">
                             <h3 class="text-xl font-bold mb-2 text-gray-900">Chairman, ADHIAD</h3>
-                            <img src="images/achievements/adhiad.png" alt="ADHIAD" class="w-full h-auto mb-4">
+                            <img src="images/achievements/adhiad.png" alt="ADHIAD" class="w-full h-auto mb-4" loading="lazy">
                             <p class="text-gray-600 leading-relaxed">
                                 Chairman of the Aerospace Defense Hi-Tech Industries Association of Devanahalli (ADHIAD), an organisation representing all industries located within the KIADB Industrial Park.
                             </p>
                         </div>
                         
-                        <div class="border-l-4 border-pink-600 pl-6">
+                        <div class="border-l-4 border-gray-600 pl-6">
                             <h3 class="text-xl font-bold mb-2 text-gray-900">Southern Defence Corridor</h3>
-                            <img src="images/achievements/southern-defence-corridor.png" alt="Southern Defence Corridor" class="w-full h-auto mb-4">
+                            <img src="images/achievements/southern-defence-corridor.png" alt="Southern Defence Corridor" class="w-full h-auto mb-4" loading="lazy">
                             <p class="text-gray-600 leading-relaxed">
                                 Actively supported the Government of Tamil Nadu's initiative to establish the Southern Defence Corridor in Sulur, Coimbatore, notably by contributing a substantial land parcel of 360 acres to TIDCO.
                             </p>
                         </div>
                         
-                        <div class="border-l-4 border-purple-600 pl-6">
+                        <div class="border-l-4 border-black pl-6">
                             <h3 class="text-xl font-bold mb-2 text-gray-900">Public-Private Partnerships</h3>
                             <p class="text-gray-600 leading-relaxed">
                                 Over the last thirty years, led numerous public-private-partnership (PPP) initiatives—beginning with DRDO and HAL—and is currently engaged as an exclusive partner with L&T and BEL in advancing India's fifth-generation fighter aircraft program.
                             </p>
                         </div>
                         
-                        <div class="border-l-4 border-blue-600 pl-6">
+                        <div class="border-l-4 border-gray-700 pl-6">
                             <h3 class="text-xl font-bold mb-2 text-gray-900">Recognition</h3>
-                            <img src="images/achievements/recognition.jpg" alt="Recognition" class="w-full h-auto mb-4">
+                            <img src="images/achievements/recognition.jpg" alt="Recognition" class="w-full h-auto mb-4" loading="lazy">
                             <p class="text-gray-600 leading-relaxed">
                                 Conferred the degree of <strong>Doctor of Engineering & Technology (Honoris Causa)</strong> from University of Engineering and Management, Kolkata, in recognition of outstanding contribution in the field of Technology & Innovation and dedicated service to the nation.
                             </p>
@@ -735,17 +735,17 @@
     </section>
     
     <!-- Bangalore Aerospace FDI Section -->
-    <section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-50 relative z-10">
+    <section class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
             <div class="max-w-4xl mx-auto section-hidden">
                 <h2 class="text-4xl font-display font-bold mb-8 text-center gradient-text">Bangalore: A Global Aerospace Hub</h2>
                 <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl">
                     <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        Bangalore, the capital of India's southern Karnataka state, came <strong class="text-purple-600">third in fDi's 2020/21 ranking</strong>, up from fourth place in the previous study. An estimated total of more than <strong class="text-purple-600">7,000 aerospace FDI jobs</strong> were created in the city between 2015 and 2019, the highest out of all locations analysed.
+                        Bangalore, the capital of India's southern Karnataka state, came <strong class="text-black">third in fDi's 2020/21 ranking</strong>, up from fourth place in the previous study. An estimated total of more than <strong class="text-black">7,000 aerospace FDI jobs</strong> were created in the city between 2015 and 2019, the highest out of all locations analysed.
                     </p>
-                    <img src="images/achievements/bangalore-aerospace-hub.png" alt="Bangalore Aerospace Hub" class="w-full h-auto mb-4">
+                    <img src="images/achievements/bangalore-aerospace-hub.png" alt="Bangalore Aerospace Hub" class="w-full h-auto mb-4" loading="lazy">
                     <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        Notable investors include UK-based <strong>Rolls-Royce Holdings</strong> and <strong>Liebherr Aerospace</strong>, part of Switzerland-based Liebherr. In September 2018, US-based multinational <strong>Boeing</strong> announced plans to set up a <strong class="text-purple-600">$156m electronic manufacturing and avionic assembly facility</strong> in its Bangalore tech hub, creating <strong class="text-purple-600">2,600 jobs</strong>.
+                        Notable investors include UK-based <strong>Rolls-Royce Holdings</strong> and <strong>Liebherr Aerospace</strong>, part of Switzerland-based Liebherr. In September 2018, US-based multinational <strong>Boeing</strong> announced plans to set up a <strong class="text-black">$156m electronic manufacturing and avionic assembly facility</strong> in its Bangalore tech hub, creating <strong class="text-black">2,600 jobs</strong>.
                     </p>
                 </div>
             </div>
@@ -753,10 +753,10 @@
     </section>
     
     <!-- Design Institutionalization Section -->
-    <section class="py-20 bg-gradient-to-br from-purple-50 to-pink-50 relative z-10">
+    <section class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
             <div class="max-w-4xl mx-auto section-hidden">
-                <div class="bg-gradient-to-r from-purple-600 to-pink-600 p-8 md:p-12 rounded-2xl text-white shadow-xl">
+                <div class="bg-gradient-to-r from-gray-800 to-black p-8 md:p-12 rounded-2xl text-white shadow-xl">
                     <div class="flex items-center justify-center mb-6">
                         <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -773,13 +773,13 @@
     </section>
     
     <!-- Company Section -->
-    <section id="company" class="py-20 bg-gradient-to-br from-gray-50 to-purple-50 relative z-10">
+    <section id="company" class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
             <div class="max-w-4xl mx-auto section-hidden">
                 <h2 class="text-5xl font-display font-bold text-center mb-4 gradient-text">Dynamatic Technologies Limited</h2>
                 <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl mt-12">
                     <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        Dynamatic Technologies Limited designs and builds highly engineered products for <strong class="text-purple-600">Hydraulic, Aeronautic, Metallurgy and Security</strong> applications.
+                        Dynamatic Technologies Limited designs and builds highly engineered products for <strong class="text-black">Hydraulic, Aeronautic, Metallurgy and Security</strong> applications.
                     </p>
                     <p class="text-lg text-gray-700 leading-relaxed">
                         With futuristic design, engineering and manufacturing facilities in <strong>Europe and India</strong>, we are able to meet customers' exacting requirements on <strong>6 continents</strong>.
@@ -787,10 +787,13 @@
                 </div>
             </div>
         </div>
+        <div class="flex justify-center mt-8">
+        <a href="https://www.dynamatics.com" target="_blank" class="bg-gradient-to-r from-gray-800 to-black text-white px-4 py-2 rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Learn More</a>
+    </div>
     </section>
     
     <!-- Twitter/X Posts Section -->
-    <section id="twitter" class="py-20 bg-gradient-to-br from-gray-50 to-purple-50 relative z-10">
+    <section id="twitter" class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center mb-16 section-hidden">
@@ -800,7 +803,7 @@
                 
                 <div class="section-hidden">
                     <!-- Twitter Timeline Widget -->
-                    <div class="flex justify-center">
+                    <!-- <div class="flex justify-center">
                         <a 
                             class="twitter-timeline" 
                             data-width="100%" 
@@ -811,15 +814,17 @@
                         >
                             Tweets by UTobyM
                         </a>
-                    </div>
-                    
+                    </div> -->
+                    <div class="flex justify-center">
+                    <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Together for India 🇮🇳 <a href="https://t.co/G6tpfkUvPp">https://t.co/G6tpfkUvPp</a> <a href="https://t.co/zwsSF26kiW">pic.twitter.com/zwsSF26kiW</a></p>&mdash; ᴜᴅᴀʏᴀɴᴛ ᴛᴏʙʏ ᴍᴀʟʜᴏᴜᴛʀᴀ 🇮🇳✨️ (@UTobyM) <a href="https://twitter.com/UTobyM/status/1985632045050315144?ref_src=twsrc%5Etfw">November 4, 2025</a></blockquote>
                     <!-- Alternative: Direct link if embed doesn't work -->
+                </div>
                     <div class="mt-8 text-center">
                         <a 
                             href="https://x.com/UTobyM" 
                             target="_blank" 
                             rel="noopener noreferrer"
-                            class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300"
+                            class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-gray-800 to-black text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300"
                         >
                             <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
@@ -903,10 +908,10 @@
                     <p class="text-xl text-gray-600">Feel free to reach out</p>
                 </div>
                 
-                <div class="bg-gradient-to-br from-purple-50 to-blue-50 p-8 md:p-12 rounded-2xl shadow-lg section-hidden">
+                <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-8 md:p-12 rounded-2xl shadow-lg section-hidden">
                     <div class="space-y-6">
                         <div class="flex items-start">
-                            <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-full flex items-center justify-center flex-shrink-0">
+                            <div class="w-12 h-12 bg-gradient-to-br from-gray-700 to-black rounded-full flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
@@ -922,7 +927,7 @@
                         </div>
                         
                         <div class="flex items-start">
-                            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
+                            <div class="w-12 h-12 bg-gradient-to-br from-gray-800 to-gray-600 rounded-full flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                                 </svg>
@@ -930,8 +935,8 @@
                             <div class="ml-4">
                                 <h3 class="text-lg font-semibold text-gray-900 mb-1">Phone</h3>
                                 <p class="text-gray-600">
-                                    <a href="tel:+918021111223" class="hover:text-purple-600 transition-colors">+91 80 2111 1223</a> / 
-                                    <a href="tel:+918022040535" class="hover:text-purple-600 transition-colors">2204 0535</a>
+                                    <a href="tel:+918021111223" class="hover:text-black transition-colors">+91 80 2111 1223</a> / 
+                                    <a href="tel:+918022040535" class="hover:text-black transition-colors">2204 0535</a>
                                 </p>
                             </div>
                         </div>
@@ -959,15 +964,24 @@
             }
         });
         
-        // Page load animation
+        // Page load animation - reduce delay for faster perceived load
         window.addEventListener('load', () => {
             const loader = document.getElementById('loader');
+            // Reduce delay from 500ms to 200ms for faster perceived load
             setTimeout(() => {
                 loader.classList.add('hidden');
-            }, 500);
+            }, 200);
         });
         
-        // Scroll animations
+        // Hide loader immediately if page is already loaded (for cached pages)
+        if (document.readyState === 'complete') {
+            const loader = document.getElementById('loader');
+            if (loader) {
+                loader.classList.add('hidden');
+            }
+        }
+        
+        // Scroll animations - use requestIdleCallback for better performance
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -976,19 +990,35 @@
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('section-visible');
-                    entry.target.classList.remove('section-hidden');
+                    // Use requestAnimationFrame for smooth animations
+                    requestAnimationFrame(() => {
+                        entry.target.classList.add('section-visible');
+                        entry.target.classList.remove('section-hidden');
+                    });
                 }
             });
         }, observerOptions);
         
-        document.querySelectorAll('.section-hidden').forEach(el => {
-            observer.observe(el);
-        });
+        // Observe elements when idle to avoid blocking main thread
+        if ('requestIdleCallback' in window) {
+            requestIdleCallback(() => {
+                document.querySelectorAll('.section-hidden').forEach(el => {
+                    observer.observe(el);
+                });
+            });
+        } else {
+            // Fallback for browsers without requestIdleCallback
+            setTimeout(() => {
+                document.querySelectorAll('.section-hidden').forEach(el => {
+                    observer.observe(el);
+                });
+            }, 100);
+        }
         
-        // Navbar scroll effect - change color based on scroll position
+        // Navbar scroll effect - change color based on scroll position (throttled for performance)
         let lastScroll = 0;
         const navbar = document.getElementById('navbar');
+        let ticking = false;
         
         function getHeroHeight() {
             const heroSection = document.getElementById('home');
@@ -1020,16 +1050,29 @@
             }
             
             lastScroll = currentScroll;
+            ticking = false;
+        }
+        
+        // Throttled scroll handler for better performance
+        function onScroll() {
+            if (!ticking) {
+                requestAnimationFrame(updateNavbar);
+                ticking = true;
+            }
         }
         
         // Initial check
         updateNavbar();
         
-        // Update on scroll
-        window.addEventListener('scroll', updateNavbar);
+        // Update on scroll (throttled)
+        window.addEventListener('scroll', onScroll, { passive: true });
         
-        // Update on resize (in case hero height changes)
-        window.addEventListener('resize', updateNavbar);
+        // Update on resize (throttled)
+        let resizeTimeout;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(updateNavbar, 150);
+        }, { passive: true });
         
         // Mobile menu toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -1207,7 +1250,30 @@
         });
         
     </script>
-    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    <!-- Load Twitter widgets asynchronously after page load -->
+    <script>
+        // Load Twitter widgets only when needed (when Twitter section is visible)
+        const twitterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Load Twitter widgets script only when section is visible
+                    if (!document.querySelector('script[src="https://platform.twitter.com/widgets.js"]')) {
+                        const script = document.createElement('script');
+                        script.src = 'https://platform.twitter.com/widgets.js';
+                        script.async = true;
+                        script.charset = 'utf-8';
+                        document.body.appendChild(script);
+                    }
+                    twitterObserver.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '200px' });
+        
+        const twitterSection = document.getElementById('twitter');
+        if (twitterSection) {
+            twitterObserver.observe(twitterSection);
+        }
+    </script>
 </body>
 </html>
 
