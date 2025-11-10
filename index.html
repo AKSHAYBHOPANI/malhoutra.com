@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
     <link rel="dns-prefetch" href="https://platform.twitter.com">
     <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link rel="dns-prefetch" href="https://api.allorigins.win">
+    <link rel="dns-prefetch" href="https://news.dynamatics.biz">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -484,6 +486,23 @@
                 right: 10px;
             }
         }
+        
+        /* Line clamp utilities for text truncation */
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
     </style>
 </head>
 <body class="bg-white text-gray-900">
@@ -503,7 +522,7 @@
                     <a href="#about" class="transition-colors duration-300">About</a>
                     <a href="#achievements" class="transition-colors duration-300">Achievements</a>
                     <a href="#company" class="transition-colors duration-300">Company</a>
-                    <a href="#twitter" class="transition-colors duration-300">Latest Posts</a>
+                    <a href="#twitter" id="latest-posts-nav" class="transition-colors duration-300">Latest Posts</a>
                     <a href="#gallery" class="transition-colors duration-300">Gallery</a>
                     <a href="#contact" class="transition-colors duration-300">Contact</a>
                 </div>
@@ -520,7 +539,7 @@
                 <a href="#about" class="block transition-colors duration-300">About</a>
                 <a href="#achievements" class="block transition-colors duration-300">Achievements</a>
                 <a href="#company" class="block transition-colors duration-300">Company</a>
-                <a href="#twitter" class="block transition-colors duration-300">Latest Posts</a>
+                <a href="#twitter" id="latest-posts-nav-mobile" class="block transition-colors duration-300">Latest Posts</a>
                 <a href="#gallery" class="block transition-colors duration-300">Gallery</a>
                 <a href="#contact" class="block transition-colors duration-300">Contact</a>
             </div>
@@ -532,9 +551,9 @@
         <!-- Background Image Slider -->
         <div class="bg-slider">
             <div class="bg-slide active" style="background-image: url('images/banner/1.jpg');"></div>
-            <div class="bg-slide" style="background-image: url('images/banner/2.jpg');"></div>
-            <div class="bg-slide" style="background-image: url('images/banner/3.jpg');"></div>
-            <div class="bg-slide" style="background-image: url('images/banner/4.jpg');"></div>
+            <div class="bg-slide" data-bg="images/banner/2.jpg"></div>
+            <div class="bg-slide" data-bg="images/banner/3.jpg"></div>
+            <div class="bg-slide" data-bg="images/banner/4.jpg"></div>
         </div>
         
         <!-- Slider Navigation Dots -->
@@ -793,6 +812,34 @@
     </div>
     </section>
     
+    <!-- News Section -->
+    <section id="news" class="py-20 bg-white relative z-10" style="display: none;">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 section-hidden">
+                    <h2 class="text-5xl font-display font-bold mb-4 gradient-text">Latest News</h2>
+                    <p class="text-xl text-gray-600">Dynamatic Technologies Limited News & Events</p>
+                </div>
+                
+                <div id="news-container" class="section-hidden">
+                    <!-- News items will be loaded here -->
+                    <div class="flex justify-center items-center py-12">
+                        <div class="text-gray-600">Loading news...</div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <a href="https://news.dynamatics.biz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-gray-800 to-black text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                        View All News
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
     <!-- Twitter/X Posts Section -->
     <section id="twitter" class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative z-10">
         <div class="container mx-auto px-6">
@@ -967,21 +1014,50 @@
             }
         });
         
-        // Page load animation - reduce delay for faster perceived load
-        window.addEventListener('load', () => {
-            const loader = document.getElementById('loader');
-            // Reduce delay from 500ms to 200ms for faster perceived load
-            setTimeout(() => {
-                loader.classList.add('hidden');
-            }, 200);
-        });
-        
-        // Hide loader immediately if page is already loaded (for cached pages)
-        if (document.readyState === 'complete') {
+        // Page load animation - don't wait for images, use DOMContentLoaded for faster load
+        // Hide loader when DOM is ready, not when all images are loaded
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => {
+                const loader = document.getElementById('loader');
+                setTimeout(() => {
+                    if (loader) {
+                        loader.classList.add('hidden');
+                    }
+                }, 200);
+            });
+        } else {
+            // DOM is already loaded
             const loader = document.getElementById('loader');
             if (loader) {
-                loader.classList.add('hidden');
+                setTimeout(() => {
+                    loader.classList.add('hidden');
+                }, 200);
             }
+        }
+        
+        // Lazy load background images for slider slides
+        function lazyLoadBackgroundImages() {
+            const slides = document.querySelectorAll('.bg-slide[data-bg]');
+            slides.forEach((slide, index) => {
+                // Load images with a slight delay to prioritize first slide
+                setTimeout(() => {
+                    const bgUrl = slide.getAttribute('data-bg');
+                    if (bgUrl) {
+                        const img = new Image();
+                        img.onload = () => {
+                            slide.style.backgroundImage = `url('${bgUrl}')`;
+                        };
+                        img.src = bgUrl;
+                    }
+                }, index * 500); // Stagger loading: 0ms, 500ms, 1000ms, 1500ms
+            });
+        }
+        
+        // Start lazy loading background images after DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', lazyLoadBackgroundImages);
+        } else {
+            lazyLoadBackgroundImages();
         }
         
         // Scroll animations - use requestIdleCallback for better performance
@@ -1251,6 +1327,127 @@
                 }
             }
         });
+        
+        // Fetch and display RSS feed
+        async function fetchRSSFeed() {
+            const newsContainer = document.getElementById('news-container');
+            if (!newsContainer) return;
+            
+            try {
+                // Use CORS proxy to fetch RSS feed
+                const proxyUrl = 'https://api.allorigins.win/raw?url=';
+                const rssUrl = 'https://news.dynamatics.biz/feed/';
+                
+                const response = await fetch(proxyUrl + encodeURIComponent(rssUrl));
+                const xmlText = await response.text();
+                
+                // Parse XML
+                const parser = new DOMParser();
+                const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
+                
+                // Extract items
+                const items = xmlDoc.querySelectorAll('item');
+                const newsItems = [];
+                
+                items.forEach((item, index) => {
+                    if (index < 3) { // Limit to 3 items
+                        const title = item.querySelector('title')?.textContent || '';
+                        const link = item.querySelector('link')?.textContent || '';
+                        const description = item.querySelector('description')?.textContent || '';
+                        const pubDate = item.querySelector('pubDate')?.textContent || '';
+                        
+                        // Clean description (remove HTML tags)
+                        const tempDiv = document.createElement('div');
+                        tempDiv.innerHTML = description;
+                        const cleanDescription = tempDiv.textContent || tempDiv.innerText || '';
+                        
+                        // Format date
+                        let formattedDate = '';
+                        if (pubDate) {
+                            try {
+                                const date = new Date(pubDate);
+                                formattedDate = date.toLocaleDateString('en-US', { 
+                                    year: 'numeric', 
+                                    month: 'long', 
+                                    day: 'numeric' 
+                                });
+                            } catch (e) {
+                                formattedDate = pubDate;
+                            }
+                        }
+                        
+                        newsItems.push({
+                            title: title.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"'),
+                            link,
+                            description: cleanDescription.substring(0, 150) + (cleanDescription.length > 150 ? '...' : ''),
+                            date: formattedDate
+                        });
+                    }
+                });
+                
+                // Display news items
+                if (newsItems.length > 0) {
+                    const newsSection = document.getElementById('news');
+                    if (newsSection) {
+                        newsSection.style.display = 'block';
+                    }
+                    
+                    // Update navigation links to point to News section
+                    const latestPostsNav = document.getElementById('latest-posts-nav');
+                    const latestPostsNavMobile = document.getElementById('latest-posts-nav-mobile');
+                    if (latestPostsNav) {
+                        latestPostsNav.href = '#news';
+                        latestPostsNav.textContent = 'Latest News';
+                    }
+                    if (latestPostsNavMobile) {
+                        latestPostsNavMobile.href = '#news';
+                        latestPostsNavMobile.textContent = 'Latest News';
+                    }
+                    
+                    newsContainer.innerHTML = `
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            ${newsItems.map(item => `
+                                <div class="bg-white border border-gray-200 rounded-xl shadow-lg card-hover overflow-hidden">
+                                    <div class="p-6">
+                                        <div class="text-sm text-gray-500 mb-3">${item.date}</div>
+                                        <h3 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2">${item.title}</h3>
+                                        <p class="text-gray-600 mb-4 line-clamp-3">${item.description}</p>
+                                        <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-black font-semibold hover:text-gray-700 transition-colors">
+                                            Read More
+                                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `;
+                } else {
+                    // Hide section if no news items found
+                    const newsSection = document.getElementById('news');
+                    if (newsSection) {
+                        newsSection.style.display = 'none';
+                    }
+                }
+            } catch (error) {
+                console.error('Error fetching RSS feed:', error);
+                // Hide section on error
+                const newsSection = document.getElementById('news');
+                if (newsSection) {
+                    newsSection.style.display = 'none';
+                }
+            }
+        }
+        
+        // Load news feed on page load (don't wait for intersection since section is hidden)
+        // Fetch RSS feed after DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', fetchRSSFeed);
+        } else {
+            // DOM is already loaded
+            fetchRSSFeed();
+        }
         
     </script>
     <!-- Load Twitter widgets asynchronously after page load -->
